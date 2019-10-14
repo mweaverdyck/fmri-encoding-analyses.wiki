@@ -24,19 +24,19 @@ Pre-analysis, behavioral files (*events.tsv) must be in each subject's func/ dir
 
     a. Run reconall to reconstruct anatomicals in freesurfer
 
-    `bash run_script reconall <sub>`
+        `bash run_script reconall <sub>`
 
     b. Use fmriprep to preprocess data
 
-    `bash run_script fmriprep_norecon <sub>`
+        `bash run_script fmriprep_norecon <sub>`
 
     c. Run GLM in nistats to get one contrast per node per task
 
-    `bash run_script glm <sub>`
+        `bash run_script glm <sub>`
 
     d. Run RSA on each task and create difference images
 
-    `bash run_script rsacorr <sub>`
+        `bash run_script rsacorr <sub>`
 
 5. Run Quality Assurance tests
 
