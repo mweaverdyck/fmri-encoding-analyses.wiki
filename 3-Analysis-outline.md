@@ -18,7 +18,7 @@ Pre-analysis, behavioral files (*events.tsv) must be in each subject's func/ dir
 
 `python organize_as_BIDS.py <sub-num>` 
 
-4. Run full first-level analysis
+4. Run full first-level analysis\n
 `bash run_script full <sub>`
     1. Run reconall to reconstruct anatomicals in freesurfer
         `bash run_script reconall <sub>`
