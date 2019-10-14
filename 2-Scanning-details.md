@@ -1,7 +1,7 @@
 * Anatomical image: mprage
 
 * Functional runs:
- * HCP sequences
+ ** HCP sequences
  * 750 ms TRs
  * 6.5 min runs
  * Auto Align used for all sequences (HCP version)
